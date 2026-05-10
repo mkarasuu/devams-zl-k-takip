@@ -1,1 +1,1 @@
-# devams-zl-k-takip
+# devamsizlik-takip
